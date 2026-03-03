@@ -55,7 +55,7 @@ Modelo analítico aplicado al sector retail que integra ventas, compras e invent
 ## 🤝 Conectemos
 
 📩 pnicolas.acha@gmail.com  
-🔗 [LinkedIn](www.linkedin.com/in/pedronicolasacha/)
+🔗 [LinkedIn](https://www.linkedin.com/in/pedronicolasacha/)
 
 ---
 
